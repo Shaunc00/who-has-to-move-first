@@ -1,2 +1,4 @@
 # The records and the code are checked by hash, so git must never change a line ending.
 * -text
+# The .cmd files are command output saved by the lab, not Windows scripts.
+*.cmd linguist-language=Text

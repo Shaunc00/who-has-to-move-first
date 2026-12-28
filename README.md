@@ -5,6 +5,7 @@ A small lab about changing the certificate issuer of a VPN peer. It tests whethe
 > [!WARNING]
 > **For lab use only. Every certificate, name and address here is synthetic.**
 >
+> - **strongSwan 6.1.0 has known vulnerabilities, fixed in 6.2.0.** The lab keeps 6.1.0 because that is the version we tested. Do not use the image for anything else. See the [6.2.0 release notes](https://strongswan.org/blog/2026/12/07/strongswan-6.2.0-released.html).
 > - **Do not use these certificates, settings or scripts on a real network.** The certificate authorities were made for this test and nobody maintains them. There is no revocation checking.
 > - **Attempt 3 removes the CA limit on purpose,** as a control. It is not a recommended setting.
 > - The containers run with the `NET_ADMIN` capability, on a private Docker network with no route out. Use a machine where that is acceptable.
