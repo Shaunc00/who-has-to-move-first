@@ -1,0 +1,13 @@
+Open lab preflight 2, 2026-12-27T06:24:45Z
+Host: Darwin arm64
+Docker: 29.2.1 on linux/arm64, kernel 6.12.69-linuxkit
+Lab image: sha256:dd1fec5440859beea445ee3b12577ee827ff89c63b1a6c37ae8b8e470bbcf429
+Software: strongSwan 6.1.0, OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+Plugins on openlab-pre-gateway: charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown
+Plugins on openlab-pre-peer: charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown
+PASS: traffic is blocked without a tunnel
+PASS: one tunnel at both ends, its keys are in the Linux kernel, 5 of 5 pings, 5 packets each way
+PASS: IKE keys renewed: e5e0404632638e99/272b85b0f295e624 became a37831f9abefc23a/3ace624b51647862, IPsec identifiers stayed cb972aae/ccdbbbb7, 5 more pings and packets each way
+PASS: the capture shows 20 encrypted packets and only the first sign-in
+PASS: traffic is blocked again after the tunnel closes, and the kernel holds no keys
+RESULT: QUALIFIED with Linux kernel IPsec

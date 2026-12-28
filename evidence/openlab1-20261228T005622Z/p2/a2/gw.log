@@ -1,0 +1,179 @@
+2026-12-28T00:58:13 00[DMN] Starting IKE charon daemon (strongSwan 6.1.0, Linux 6.12.69-linuxkit, aarch64)
+2026-12-28T00:58:13 00[LIB] providers loaded by OpenSSL: legacy default
+2026-12-28T00:58:13 00[KNL] received netlink error: Unknown device type (95)
+2026-12-28T00:58:13 00[KNL] failed to create XFRM interface 'xfrmi-test-2119'
+2026-12-28T00:58:13 00[LIB] loaded plugins: charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown
+2026-12-28T00:58:13 00[JOB] spawning 16 worker threads
+2026-12-28T00:58:13 05[CFG] vici client 1 connected
+2026-12-28T00:58:13 05[CFG] vici client 1 requests: stats
+2026-12-28T00:58:13 11[CFG] vici client 1 disconnected
+2026-12-28T00:58:13 13[CFG] vici client 2 connected
+2026-12-28T00:58:13 13[CFG] vici client 2 requests: clear-creds
+2026-12-28T00:58:13 08[CFG] vici client 2 requests: get-keys
+2026-12-28T00:58:13 12[CFG] vici client 2 requests: get-shared
+2026-12-28T00:58:13 16[CFG] vici client 2 requests: load-cert
+2026-12-28T00:58:13 16[CFG] loaded certificate 'O=open-lab, CN=gw.lab.invalid'
+2026-12-28T00:58:13 05[CFG] vici client 2 requests: load-cert
+2026-12-28T00:58:13 05[CFG] loaded certificate 'O=open-lab, CN=new-ca'
+2026-12-28T00:58:13 11[CFG] vici client 2 requests: load-cert
+2026-12-28T00:58:13 11[CFG] loaded certificate 'O=open-lab, CN=old-ca'
+2026-12-28T00:58:13 13[CFG] vici client 2 requests: load-key
+2026-12-28T00:58:13 13[CFG] loaded ECDSA private key
+2026-12-28T00:58:13 08[CFG] vici client 2 requests: get-authorities
+2026-12-28T00:58:13 12[CFG] vici client 2 requests: get-pools
+2026-12-28T00:58:13 16[CFG] vici client 2 requests: get-conns
+2026-12-28T00:58:13 09[CFG] vici client 2 requests: load-conn
+2026-12-28T00:58:13 09[CFG]  conn p2a2-0b2bcc00:
+2026-12-28T00:58:13 09[CFG]   child p2a2-0b2bcc00:
+2026-12-28T00:58:13 09[CFG]    rekey_time = 3600
+2026-12-28T00:58:13 09[CFG]    life_time = 3960
+2026-12-28T00:58:13 09[CFG]    rand_time = 360
+2026-12-28T00:58:13 09[CFG]    rekey_bytes = 0
+2026-12-28T00:58:13 09[CFG]    life_bytes = 0
+2026-12-28T00:58:13 09[CFG]    rand_bytes = 0
+2026-12-28T00:58:13 09[CFG]    rekey_packets = 0
+2026-12-28T00:58:13 09[CFG]    life_packets = 0
+2026-12-28T00:58:13 09[CFG]    rand_packets = 0
+2026-12-28T00:58:13 09[CFG]    updown = (null)
+2026-12-28T00:58:13 09[CFG]    hostaccess = 0
+2026-12-28T00:58:13 09[CFG]    ipcomp = 0
+2026-12-28T00:58:13 09[CFG]    mode = TUNNEL
+2026-12-28T00:58:13 09[CFG]    policies = 1
+2026-12-28T00:58:13 09[CFG]    policies_fwd_out = 0
+2026-12-28T00:58:13 09[CFG]    dpd_action = none
+2026-12-28T00:58:13 09[CFG]    start_action = none
+2026-12-28T00:58:13 09[CFG]    close_action = none
+2026-12-28T00:58:13 09[CFG]    reqid = 0
+2026-12-28T00:58:13 09[CFG]    tfc = 0
+2026-12-28T00:58:13 09[CFG]    priority = 0
+2026-12-28T00:58:13 09[CFG]    interface = (null)
+2026-12-28T00:58:13 09[CFG]    if_id_in = 0
+2026-12-28T00:58:13 09[CFG]    if_id_out = 0
+2026-12-28T00:58:13 09[CFG]    mark_in = 0/0
+2026-12-28T00:58:13 09[CFG]    mark_in_sa = 0
+2026-12-28T00:58:13 09[CFG]    mark_out = 0/0
+2026-12-28T00:58:13 09[CFG]    set_mark_in = 0/0
+2026-12-28T00:58:13 09[CFG]    set_mark_out = 0/0
+2026-12-28T00:58:13 09[CFG]    label = (null)
+2026-12-28T00:58:13 09[CFG]    label_mode = system
+2026-12-28T00:58:13 09[CFG]    inactivity = 0
+2026-12-28T00:58:13 09[CFG]    proposals = ESP:AES_GCM_16_256/ECP_384/NO_EXT_SEQ
+2026-12-28T00:58:13 09[CFG]    local_ts = 10.77.1.1/32
+2026-12-28T00:58:13 09[CFG]    remote_ts = 10.77.2.1/32
+2026-12-28T00:58:13 09[CFG]    per_cpu_sas = 0
+2026-12-28T00:58:13 09[CFG]    hw_offload = no
+2026-12-28T00:58:13 09[CFG]    sha256_96 = 0
+2026-12-28T00:58:13 09[CFG]    copy_df = 1
+2026-12-28T00:58:13 09[CFG]    copy_ecn = 1
+2026-12-28T00:58:13 09[CFG]    copy_dscp = out
+2026-12-28T00:58:13 09[CFG]    icmp = 0
+2026-12-28T00:58:13 09[CFG]   version = 2
+2026-12-28T00:58:13 09[CFG]   local_addrs = 10.77.0.11
+2026-12-28T00:58:13 09[CFG]   remote_addrs = 10.77.0.12
+2026-12-28T00:58:13 09[CFG]   local_port = 500
+2026-12-28T00:58:13 09[CFG]   remote_port = 500
+2026-12-28T00:58:13 09[CFG]   send_certreq = 1
+2026-12-28T00:58:13 09[CFG]   send_cert = CERT_ALWAYS_SEND
+2026-12-28T00:58:13 09[CFG]   ocsp = OCSP_SEND_REPLY
+2026-12-28T00:58:13 09[CFG]   ppk_id = (null)
+2026-12-28T00:58:13 09[CFG]   ppk_required = 0
+2026-12-28T00:58:13 09[CFG]   mobike = 1
+2026-12-28T00:58:13 09[CFG]   aggressive = 0
+2026-12-28T00:58:13 09[CFG]   pull = 1
+2026-12-28T00:58:13 09[CFG]   dscp = 0x00
+2026-12-28T00:58:13 09[CFG]   encap = 0
+2026-12-28T00:58:13 09[CFG]   dpd_delay = 0
+2026-12-28T00:58:13 09[CFG]   dpd_timeout = 0
+2026-12-28T00:58:13 09[CFG]   fragmentation = 2
+2026-12-28T00:58:13 09[CFG]   childless = 0
+2026-12-28T00:58:13 09[CFG]   unique = UNIQUE_NO
+2026-12-28T00:58:13 09[CFG]   keyingtries = 1
+2026-12-28T00:58:13 09[CFG]   reauth_time = 0
+2026-12-28T00:58:13 09[CFG]   rekey_time = 14400
+2026-12-28T00:58:13 09[CFG]   over_time = 1440
+2026-12-28T00:58:13 09[CFG]   rand_time = 1440
+2026-12-28T00:58:13 09[CFG]   proposals = IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-28T00:58:13 09[CFG]   if_id_in = 0
+2026-12-28T00:58:13 09[CFG]   if_id_out = 0
+2026-12-28T00:58:13 09[CFG]   local:
+2026-12-28T00:58:13 09[CFG]    id = gw.lab.invalid
+2026-12-28T00:58:13 09[CFG]    class = public key
+2026-12-28T00:58:13 09[CFG]    cert = O=open-lab, CN=gw.lab.invalid
+2026-12-28T00:58:13 09[CFG]   remote:
+2026-12-28T00:58:13 09[CFG]    id = peer.lab.invalid
+2026-12-28T00:58:13 09[CFG]    class = public key
+2026-12-28T00:58:13 09[CFG]    cacert = O=open-lab, CN=old-ca
+2026-12-28T00:58:13 09[CFG] added vici connection: p2a2-0b2bcc00
+2026-12-28T00:58:13 14[CFG] vici client 2 disconnected
+2026-12-28T00:58:16 11[CFG] vici client 3 connected
+2026-12-28T00:58:16 15[CFG] vici client 3 registered for: list-sa
+2026-12-28T00:58:16 08[CFG] vici client 3 requests: list-sas
+2026-12-28T00:58:16 12[CFG] vici client 3 disconnected
+2026-12-28T00:58:16 16[CFG] vici client 4 connected
+2026-12-28T00:58:16 15[CFG] vici client 4 registered for: list-conn
+2026-12-28T00:58:16 09[CFG] vici client 4 requests: list-conns
+2026-12-28T00:58:16 14[CFG] vici client 4 disconnected
+2026-12-28T00:58:16 06[CFG] vici client 5 connected
+2026-12-28T00:58:16 11[CFG] vici client 5 registered for: list-cert
+2026-12-28T00:58:16 08[CFG] vici client 5 requests: list-certs
+2026-12-28T00:58:16 16[CFG] vici client 5 disconnected
+2026-12-28T00:58:16 11[CFG] vici client 6 connected
+2026-12-28T00:58:16 15[CFG] vici client 6 registered for: list-cert
+2026-12-28T00:58:16 10[CFG] vici client 6 requests: list-certs
+2026-12-28T00:58:16 06[CFG] vici client 6 disconnected
+2026-12-28T00:58:18 13[NET] <1> received packet: from 10.77.0.12[500] to 10.77.0.11[500] (296 bytes)
+2026-12-28T00:58:18 13[ENC] <1> parsed IKE_SA_INIT request 0 [ SA KE No N(NATD_S_IP) N(NATD_D_IP) N(FRAG_SUP) N(HASH_ALG) N(REDIR_SUP) ]
+2026-12-28T00:58:18 13[CFG] <1> looking for an IKEv2 config for 10.77.0.11...10.77.0.12
+2026-12-28T00:58:18 13[CFG] <1>   candidate: 10.77.0.11...10.77.0.12, prio 3124
+2026-12-28T00:58:18 13[CFG] <1> found matching ike config: 10.77.0.11...10.77.0.12 with prio 3124
+2026-12-28T00:58:18 13[IKE] <1> 10.77.0.12 is initiating IKE_SA (unnamed)[1]
+2026-12-28T00:58:18 13[CFG] <1> selecting proposal:
+2026-12-28T00:58:18 13[CFG] <1>   proposal matches
+2026-12-28T00:58:18 13[CFG] <1> received proposals: IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-28T00:58:18 13[CFG] <1> configured proposals: IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-28T00:58:18 13[CFG] <1> selected proposal: IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-28T00:58:18 13[CFG] <1> received supported signature hash algorithms: sha256 sha384 sha512 identity
+2026-12-28T00:58:18 13[CFG] <1> sending supported signature hash algorithms: sha256 sha384 sha512 identity
+2026-12-28T00:58:18 13[IKE] <1> sending cert request for "O=open-lab, CN=old-ca"
+2026-12-28T00:58:18 13[IKE] <1> sending cert request for "O=open-lab, CN=new-ca"
+2026-12-28T00:58:18 13[ENC] <1> generating IKE_SA_INIT response 0 [ SA KE No N(NATD_S_IP) N(NATD_D_IP) CERTREQ N(FRAG_SUP) N(HASH_ALG) N(CHDLESS_SUP) N(MULT_AUTH) ]
+2026-12-28T00:58:18 13[NET] <1> sending packet: from 10.77.0.11[500] to 10.77.0.12[500] (349 bytes)
+2026-12-28T00:58:18 15[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (825 bytes)
+2026-12-28T00:58:18 15[ENC] <1> parsed IKE_AUTH request 1 [ IDi CERT N(INIT_CONTACT) CERTREQ IDr AUTH SA TSi TSr N(MOBIKE_SUP) N(NO_ADD_ADDR) N(MULT_AUTH) N(EAP_ONLY) N(MSG_ID_SYN_SUP) ]
+2026-12-28T00:58:18 15[IKE] <1> received 1 cert requests for an unknown ca
+2026-12-28T00:58:18 15[IKE] <1> received end entity cert "O=open-lab, CN=peer.lab.invalid"
+2026-12-28T00:58:18 15[CFG] <1> looking for peer configs matching 10.77.0.11[gw.lab.invalid]...10.77.0.12[peer.lab.invalid]
+2026-12-28T00:58:18 15[CFG] <1>   candidate "p2a2-0b2bcc00", match: 20/20/3100 (me/other/ike)
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1> selected peer config 'p2a2-0b2bcc00'
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1>   using certificate "O=open-lab, CN=peer.lab.invalid"
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1>   certificate "O=open-lab, CN=peer.lab.invalid" key: 256 bit ECDSA
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1>   using trusted ca certificate "O=open-lab, CN=new-ca"
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1>   certificate "O=open-lab, CN=new-ca" key: 256 bit ECDSA
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1>   reached self-signed root ca with a path length of 0
+2026-12-28T00:58:18 15[IKE] <p2a2-0b2bcc00|1> authentication of 'peer.lab.invalid' with ECDSA_WITH_SHA256_DER successful
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1> constraint check failed: peer not authenticated by CA 'O=open-lab, CN=old-ca'
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1> selected peer config 'p2a2-0b2bcc00' unacceptable: non-matching authentication done
+2026-12-28T00:58:18 15[CFG] <p2a2-0b2bcc00|1> no alternative config found
+2026-12-28T00:58:18 15[IKE] <p2a2-0b2bcc00|1> peer supports MOBIKE
+2026-12-28T00:58:18 15[ENC] <p2a2-0b2bcc00|1> generating IKE_AUTH response 1 [ N(AUTH_FAILED) ]
+2026-12-28T00:58:18 15[NET] <p2a2-0b2bcc00|1> sending packet: from 10.77.0.11[4500] to 10.77.0.12[4500] (65 bytes)
+2026-12-28T00:58:18 09[CFG] vici client 7 connected
+2026-12-28T00:58:18 08[CFG] vici client 7 registered for: list-sa
+2026-12-28T00:58:18 16[CFG] vici client 7 requests: list-sas
+2026-12-28T00:58:18 13[CFG] vici client 7 disconnected
+2026-12-28T00:58:21 05[CFG] vici client 8 connected
+2026-12-28T00:58:21 09[CFG] vici client 8 registered for: list-sa
+2026-12-28T00:58:21 06[CFG] vici client 8 requests: list-sas
+2026-12-28T00:58:21 15[CFG] vici client 8 disconnected
+2026-12-28T00:58:21 14[CFG] vici client 9 connected
+2026-12-28T00:58:21 08[CFG] vici client 9 registered for: list-conn
+2026-12-28T00:58:21 16[CFG] vici client 9 requests: list-conns
+2026-12-28T00:58:21 13[CFG] vici client 9 disconnected
+2026-12-28T00:58:21 14[CFG] vici client 10 connected
+2026-12-28T00:58:21 09[CFG] vici client 10 registered for: list-cert
+2026-12-28T00:58:21 06[CFG] vici client 10 requests: list-certs
+2026-12-28T00:58:21 05[CFG] vici client 10 disconnected
+2026-12-28T00:58:21 10[CFG] vici client 11 connected
+2026-12-28T00:58:21 09[CFG] vici client 11 registered for: list-cert
+2026-12-28T00:58:21 11[CFG] vici client 11 requests: list-certs
+2026-12-28T00:58:21 14[CFG] vici client 11 disconnected

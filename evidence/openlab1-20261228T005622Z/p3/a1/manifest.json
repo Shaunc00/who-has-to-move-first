@@ -1,0 +1,62 @@
+{
+ "attempt": 1,
+ "tag": "p3a1-63a7593d",
+ "setup": [
+  [
+   "gw",
+   "--load-all",
+   "--clear"
+  ],
+  [
+   "peer",
+   "--load-all",
+   "--clear"
+  ]
+ ],
+ "steps": [
+  {
+   "step": 0,
+   "start": "2026-12-28T01:01:20.099494Z",
+   "commands": [
+    [
+     "peer",
+     "--initiate",
+     "--child",
+     "p3a1-63a7593d",
+     "--timeout",
+     "20"
+    ]
+   ],
+   "gw_log_line": 123,
+   "peer_log_line": 121,
+   "end": "2026-12-28T01:01:23.650513Z"
+  }
+ ],
+ "records": {
+  "0.capture.txt": "219207b1363fdd6fb2ac1b134bc700aa868452e766d358eddd0aa54d66e4aa27",
+  "0.cmd": "a4002ae68a2184dc8d9b081d8f550d3e31452c00cf557510cd5dbf775079a9e2",
+  "0.gw.txt": "b852ff7add177c37bc800db1e5c75fbb1fb8829d5f64a88148e960f8eb9f26ec",
+  "0.pcap": "570c96be135bfa6edd46039d8e54a2c64d664f4cc0019324fcae0d14c27106cb",
+  "0.peer.txt": "3b51cea449e7512ecc7a249ff245eddbd56e44511079355898ca981bb7a0879d",
+  "0.ping": "ceba42d0baf97c3805f0521de3dff2a9fc792990e65d658c0c84d2d0556ce74c",
+  "after.gw.conf": "f31435aad60c1fa05ec53b5db357a3258a5b7f7809fadd2050b327f7bf780486",
+  "after.peer.conf": "1b7e066cf42dcd7cf3fa64c2643d8ba6d7aaca538649d3e91116e053a94af7ef",
+  "before.gw.conf": "f31435aad60c1fa05ec53b5db357a3258a5b7f7809fadd2050b327f7bf780486",
+  "before.gw.txt": "c778553c83ff9943d62d11623c0520ad2fe7496883ec78d1440487da97fbd96a",
+  "before.own.txt": "2159602a0459cc3a1a78f96c017a9f82a73c9ef72f2f55ccb1e6be437275f840",
+  "before.peer.conf": "1b7e066cf42dcd7cf3fa64c2643d8ba6d7aaca538649d3e91116e053a94af7ef",
+  "before.peer.txt": "11c495e09909a706ffd96f619492abf75622e6eca123d0e80fa57d216002193c",
+  "before.ping": "6f6af80d34a95428d9dd6f45828f91e2699b6c2b692778e3b33f9cc20bd904bf",
+  "gw.log": "29ee8510219a6cd1e423e1355b57d1c31a8fe214919b50e836c9bc696887bf57",
+  "peer.log": "101f58ba6631ef67c50e2ac4acc2afbdd9868f36d697d30fe754f6a6b2df18db"
+ },
+ "run": "openlab1-20261228T005622Z",
+ "image": "sha256:dd1fec5440859beea445ee3b12577ee827ff89c63b1a6c37ae8b8e470bbcf429",
+ "revision": "82c9365206ddaf91dda54e33fc5c3177a4f0ce2c",
+ "code": {
+  "run.py": "e8b04fcb5fc2f504ce50ef00ac59874c2aaaff0af16cee9796549bbdf397373a",
+  "analyse.py": "06545cf24361a7d461c8d737d756243dc84256ee61a0e142131ce623a20ad5e3",
+  "lab-node.sh": "447dee9633ffd63f37d785ce10e22868604f8cd424ecf8a52f5d327de55b1472"
+ },
+ "pass": 3
+}

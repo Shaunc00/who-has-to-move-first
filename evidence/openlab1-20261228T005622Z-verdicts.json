@@ -1,0 +1,478 @@
+{
+ "run": "openlab1-20261228T005622Z",
+ "test_only": false,
+ "approved_analysis": true,
+ "passes": {
+  "1": {
+   "1": {
+    "attempt": 1,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "2": {
+    "attempt": 2,
+    "verdict": "Refused because of the CA",
+    "reason": "",
+    "start": null
+   },
+   "3": {
+    "attempt": 3,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "4": {
+    "attempt": 4,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "5": {
+    "attempt": 5,
+    "verdict": "Refused because of the CA",
+    "reason": "",
+    "start": null
+   },
+   "6": {
+    "attempt": 6,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "7": {
+    "attempt": 7,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "8": {
+    "attempt": 8,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "9": {
+    "attempt": 9,
+    "verdict": "Stayed up, then refused because of the CA",
+    "reason": "",
+    "start": "Connected"
+   }
+  },
+  "2": {
+   "1": {
+    "attempt": 1,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "2": {
+    "attempt": 2,
+    "verdict": "Refused because of the CA",
+    "reason": "",
+    "start": null
+   },
+   "3": {
+    "attempt": 3,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "4": {
+    "attempt": 4,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "5": {
+    "attempt": 5,
+    "verdict": "Refused because of the CA",
+    "reason": "",
+    "start": null
+   },
+   "6": {
+    "attempt": 6,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "7": {
+    "attempt": 7,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "8": {
+    "attempt": 8,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "9": {
+    "attempt": 9,
+    "verdict": "Stayed up, then refused because of the CA",
+    "reason": "",
+    "start": "Connected"
+   }
+  },
+  "3": {
+   "1": {
+    "attempt": 1,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "2": {
+    "attempt": 2,
+    "verdict": "Refused because of the CA",
+    "reason": "",
+    "start": null
+   },
+   "3": {
+    "attempt": 3,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "4": {
+    "attempt": 4,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "5": {
+    "attempt": 5,
+    "verdict": "Refused because of the CA",
+    "reason": "",
+    "start": null
+   },
+   "6": {
+    "attempt": 6,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "7": {
+    "attempt": 7,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "8": {
+    "attempt": 8,
+    "verdict": "Connected",
+    "reason": "",
+    "start": null
+   },
+   "9": {
+    "attempt": 9,
+    "verdict": "Stayed up, then refused because of the CA",
+    "reason": "",
+    "start": "Connected"
+   }
+  }
+ },
+ "per_pass": {
+  "1": {
+   "1": "Yes",
+   "2": "Yes",
+   "3": "Yes"
+  },
+  "2": {
+   "1": "Yes",
+   "2": "Yes",
+   "3": "Yes"
+  },
+  "3": {
+   "1": "Yes",
+   "2": "Yes",
+   "3": "Yes"
+  }
+ },
+ "answers": {
+  "1": "Yes",
+  "2": "Yes",
+  "3": "Yes"
+ },
+ "observations": {
+  "p1a2": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T00:56:38 06[CFG] vici client 7 disconnected",
+    "2026-12-28T00:56:38 11[CFG] vici client 8 connected",
+    "2026-12-28T00:56:38 08[CFG] vici client 8 registered for: list-sa",
+    "2026-12-28T00:56:38 05[CFG] vici client 8 requests: list-sas",
+    "2026-12-28T00:56:38 10[CFG] vici client 8 disconnected",
+    "2026-12-28T00:56:42 09[CFG] vici client 9 connected",
+    "2026-12-28T00:56:42 08[CFG] vici client 9 registered for: list-sa",
+    "2026-12-28T00:56:42 15[CFG] vici client 9 requests: list-sas",
+    "2026-12-28T00:56:42 06[CFG] vici client 9 disconnected",
+    "2026-12-28T00:56:42 11[CFG] vici client 10 connected",
+    "2026-12-28T00:56:42 09[CFG] vici client 10 registered for: list-conn",
+    "2026-12-28T00:56:42 05[CFG] vici client 10 requests: list-conns",
+    "2026-12-28T00:56:42 10[CFG] vici client 10 disconnected",
+    "2026-12-28T00:56:42 14[CFG] vici client 11 connected",
+    "2026-12-28T00:56:42 11[CFG] vici client 11 registered for: list-cert",
+    "2026-12-28T00:56:42 15[CFG] vici client 11 requests: list-certs",
+    "2026-12-28T00:56:42 10[CFG] vici client 11 disconnected",
+    "2026-12-28T00:56:42 14[CFG] vici client 12 connected",
+    "2026-12-28T00:56:42 08[CFG] vici client 12 registered for: list-cert",
+    "2026-12-28T00:56:42 05[CFG] vici client 12 requests: list-certs",
+    "2026-12-28T00:56:42 06[CFG] vici client 12 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p1a5": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T00:57:06 09[CFG] vici client 7 disconnected",
+    "2026-12-28T00:57:06 05[CFG] vici client 8 connected",
+    "2026-12-28T00:57:06 05[CFG] vici client 8 registered for: list-sa",
+    "2026-12-28T00:57:06 15[CFG] vici client 8 requests: list-sas",
+    "2026-12-28T00:57:06 09[CFG] vici client 8 disconnected",
+    "2026-12-28T00:57:09 07[CFG] vici client 9 connected",
+    "2026-12-28T00:57:09 07[CFG] vici client 9 registered for: list-sa",
+    "2026-12-28T00:57:09 12[CFG] vici client 9 requests: list-sas",
+    "2026-12-28T00:57:09 10[CFG] vici client 9 disconnected",
+    "2026-12-28T00:57:09 13[CFG] vici client 10 connected",
+    "2026-12-28T00:57:09 14[CFG] vici client 10 registered for: list-conn",
+    "2026-12-28T00:57:09 15[CFG] vici client 10 requests: list-conns",
+    "2026-12-28T00:57:09 10[CFG] vici client 10 disconnected",
+    "2026-12-28T00:57:09 05[CFG] vici client 11 connected",
+    "2026-12-28T00:57:09 07[CFG] vici client 11 registered for: list-cert",
+    "2026-12-28T00:57:09 12[CFG] vici client 11 requests: list-certs",
+    "2026-12-28T00:57:09 09[CFG] vici client 11 disconnected",
+    "2026-12-28T00:57:09 13[CFG] vici client 12 connected",
+    "2026-12-28T00:57:09 14[CFG] vici client 12 registered for: list-cert",
+    "2026-12-28T00:57:09 15[CFG] vici client 12 requests: list-certs",
+    "2026-12-28T00:57:09 10[CFG] vici client 12 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p1a9": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T00:57:57 11[CFG] vici client 31 disconnected",
+    "2026-12-28T00:57:57 09[CFG] vici client 32 connected",
+    "2026-12-28T00:57:57 14[CFG] vici client 32 registered for: list-sa",
+    "2026-12-28T00:57:57 10[CFG] vici client 32 requests: list-sas",
+    "2026-12-28T00:57:57 04[CFG] vici client 32 disconnected",
+    "2026-12-28T00:58:00 09[CFG] vici client 33 connected",
+    "2026-12-28T00:58:00 14[CFG] vici client 33 registered for: list-sa",
+    "2026-12-28T00:58:00 12[CFG] vici client 33 requests: list-sas",
+    "2026-12-28T00:58:00 04[CFG] vici client 33 disconnected",
+    "2026-12-28T00:58:00 01[CFG] vici client 34 connected",
+    "2026-12-28T00:58:00 09[CFG] vici client 34 registered for: list-conn",
+    "2026-12-28T00:58:00 15[CFG] vici client 34 requests: list-conns",
+    "2026-12-28T00:58:00 16[CFG] vici client 34 disconnected",
+    "2026-12-28T00:58:00 02[CFG] vici client 35 connected",
+    "2026-12-28T00:58:00 09[CFG] vici client 35 registered for: list-cert",
+    "2026-12-28T00:58:00 12[CFG] vici client 35 requests: list-certs",
+    "2026-12-28T00:58:00 04[CFG] vici client 35 disconnected",
+    "2026-12-28T00:58:00 01[CFG] vici client 36 connected",
+    "2026-12-28T00:58:00 09[CFG] vici client 36 registered for: list-cert",
+    "2026-12-28T00:58:00 15[CFG] vici client 36 requests: list-certs",
+    "2026-12-28T00:58:00 16[CFG] vici client 36 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p2a2": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T00:58:18 07[CFG] vici client 7 disconnected",
+    "2026-12-28T00:58:18 10[CFG] vici client 8 connected",
+    "2026-12-28T00:58:18 10[CFG] vici client 8 registered for: list-sa",
+    "2026-12-28T00:58:18 01[CFG] vici client 8 requests: list-sas",
+    "2026-12-28T00:58:18 07[CFG] vici client 8 disconnected",
+    "2026-12-28T00:58:22 14[CFG] vici client 9 connected",
+    "2026-12-28T00:58:22 04[CFG] vici client 9 registered for: list-sa",
+    "2026-12-28T00:58:22 05[CFG] vici client 9 requests: list-sas",
+    "2026-12-28T00:58:22 13[CFG] vici client 9 disconnected",
+    "2026-12-28T00:58:22 09[CFG] vici client 10 connected",
+    "2026-12-28T00:58:22 10[CFG] vici client 10 registered for: list-conn",
+    "2026-12-28T00:58:22 01[CFG] vici client 10 requests: list-conns",
+    "2026-12-28T00:58:22 07[CFG] vici client 10 disconnected",
+    "2026-12-28T00:58:22 14[CFG] vici client 11 connected",
+    "2026-12-28T00:58:22 04[CFG] vici client 11 registered for: list-cert",
+    "2026-12-28T00:58:22 05[CFG] vici client 11 requests: list-certs",
+    "2026-12-28T00:58:22 13[CFG] vici client 11 disconnected",
+    "2026-12-28T00:58:22 09[CFG] vici client 12 connected",
+    "2026-12-28T00:58:22 12[CFG] vici client 12 registered for: list-cert",
+    "2026-12-28T00:58:22 01[CFG] vici client 12 requests: list-certs",
+    "2026-12-28T00:58:22 07[CFG] vici client 12 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p2a5": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T00:58:45 06[CFG] vici client 7 disconnected",
+    "2026-12-28T00:58:46 09[CFG] vici client 8 connected",
+    "2026-12-28T00:58:46 09[CFG] vici client 8 registered for: list-sa",
+    "2026-12-28T00:58:46 01[CFG] vici client 8 requests: list-sas",
+    "2026-12-28T00:58:46 07[CFG] vici client 8 disconnected",
+    "2026-12-28T00:58:49 11[CFG] vici client 9 connected",
+    "2026-12-28T00:58:49 08[CFG] vici client 9 registered for: list-sa",
+    "2026-12-28T00:58:49 05[CFG] vici client 9 requests: list-sas",
+    "2026-12-28T00:58:49 06[CFG] vici client 9 disconnected",
+    "2026-12-28T00:58:49 14[CFG] vici client 10 connected",
+    "2026-12-28T00:58:49 09[CFG] vici client 10 registered for: list-conn",
+    "2026-12-28T00:58:49 01[CFG] vici client 10 requests: list-conns",
+    "2026-12-28T00:58:49 07[CFG] vici client 10 disconnected",
+    "2026-12-28T00:58:49 11[CFG] vici client 11 connected",
+    "2026-12-28T00:58:49 09[CFG] vici client 11 registered for: list-cert",
+    "2026-12-28T00:58:49 05[CFG] vici client 11 requests: list-certs",
+    "2026-12-28T00:58:49 06[CFG] vici client 11 disconnected",
+    "2026-12-28T00:58:49 14[CFG] vici client 12 connected",
+    "2026-12-28T00:58:49 13[CFG] vici client 12 registered for: list-cert",
+    "2026-12-28T00:58:49 01[CFG] vici client 12 requests: list-certs",
+    "2026-12-28T00:58:49 06[CFG] vici client 12 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p2a9": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T01:01:08 12[CFG] vici client 31 disconnected",
+    "2026-12-28T01:01:08 10[CFG] vici client 32 connected",
+    "2026-12-28T01:01:08 14[CFG] vici client 32 registered for: list-sa",
+    "2026-12-28T01:01:08 15[CFG] vici client 32 requests: list-sas",
+    "2026-12-28T01:01:08 07[CFG] vici client 32 disconnected",
+    "2026-12-28T01:01:12 10[CFG] vici client 33 connected",
+    "2026-12-28T01:01:12 08[CFG] vici client 33 registered for: list-sa",
+    "2026-12-28T01:01:12 15[CFG] vici client 33 requests: list-sas",
+    "2026-12-28T01:01:12 07[CFG] vici client 33 disconnected",
+    "2026-12-28T01:01:12 10[CFG] vici client 34 connected",
+    "2026-12-28T01:01:12 08[CFG] vici client 34 registered for: list-conn",
+    "2026-12-28T01:01:12 09[CFG] vici client 34 requests: list-conns",
+    "2026-12-28T01:01:12 06[CFG] vici client 34 disconnected",
+    "2026-12-28T01:01:12 01[CFG] vici client 35 connected",
+    "2026-12-28T01:01:12 08[CFG] vici client 35 registered for: list-cert",
+    "2026-12-28T01:01:12 15[CFG] vici client 35 requests: list-certs",
+    "2026-12-28T01:01:12 07[CFG] vici client 35 disconnected",
+    "2026-12-28T01:01:12 01[CFG] vici client 36 connected",
+    "2026-12-28T01:01:12 08[CFG] vici client 36 registered for: list-cert",
+    "2026-12-28T01:01:12 09[CFG] vici client 36 requests: list-certs",
+    "2026-12-28T01:01:12 06[CFG] vici client 36 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p3a2": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T01:01:29 12[CFG] vici client 7 disconnected",
+    "2026-12-28T01:01:30 15[CFG] vici client 8 connected",
+    "2026-12-28T01:01:30 01[CFG] vici client 8 registered for: list-sa",
+    "2026-12-28T01:01:30 06[CFG] vici client 8 requests: list-sas",
+    "2026-12-28T01:01:30 14[CFG] vici client 8 disconnected",
+    "2026-12-28T01:01:33 11[CFG] vici client 9 connected",
+    "2026-12-28T01:01:33 15[CFG] vici client 9 registered for: list-sa",
+    "2026-12-28T01:01:33 05[CFG] vici client 9 requests: list-sas",
+    "2026-12-28T01:01:33 12[CFG] vici client 9 disconnected",
+    "2026-12-28T01:01:33 13[CFG] vici client 10 connected",
+    "2026-12-28T01:01:33 09[CFG] vici client 10 registered for: list-conn",
+    "2026-12-28T01:01:33 06[CFG] vici client 10 requests: list-conns",
+    "2026-12-28T01:01:33 14[CFG] vici client 10 disconnected",
+    "2026-12-28T01:01:33 11[CFG] vici client 11 connected",
+    "2026-12-28T01:01:33 15[CFG] vici client 11 registered for: list-cert",
+    "2026-12-28T01:01:33 05[CFG] vici client 11 requests: list-certs",
+    "2026-12-28T01:01:33 12[CFG] vici client 11 disconnected",
+    "2026-12-28T01:01:33 13[CFG] vici client 12 connected",
+    "2026-12-28T01:01:33 09[CFG] vici client 12 registered for: list-cert",
+    "2026-12-28T01:01:33 06[CFG] vici client 12 requests: list-certs",
+    "2026-12-28T01:01:33 14[CFG] vici client 12 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p3a5": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T01:01:59 01[CFG] vici client 7 disconnected",
+    "2026-12-28T01:01:59 12[CFG] vici client 8 connected",
+    "2026-12-28T01:01:59 06[CFG] vici client 8 registered for: list-sa",
+    "2026-12-28T01:01:59 11[CFG] vici client 8 requests: list-sas",
+    "2026-12-28T01:01:59 14[CFG] vici client 8 disconnected",
+    "2026-12-28T01:02:02 08[CFG] vici client 9 connected",
+    "2026-12-28T01:02:02 07[CFG] vici client 9 registered for: list-sa",
+    "2026-12-28T01:02:02 10[CFG] vici client 9 requests: list-sas",
+    "2026-12-28T01:02:02 14[CFG] vici client 9 disconnected",
+    "2026-12-28T01:02:02 12[CFG] vici client 10 connected",
+    "2026-12-28T01:02:02 06[CFG] vici client 10 registered for: list-conn",
+    "2026-12-28T01:02:02 11[CFG] vici client 10 requests: list-conns",
+    "2026-12-28T01:02:02 01[CFG] vici client 10 disconnected",
+    "2026-12-28T01:02:02 08[CFG] vici client 11 connected",
+    "2026-12-28T01:02:02 07[CFG] vici client 11 registered for: list-cert",
+    "2026-12-28T01:02:02 10[CFG] vici client 11 requests: list-certs",
+    "2026-12-28T01:02:02 14[CFG] vici client 11 disconnected",
+    "2026-12-28T01:02:02 12[CFG] vici client 12 connected",
+    "2026-12-28T01:02:02 06[CFG] vici client 12 registered for: list-cert",
+    "2026-12-28T01:02:02 11[CFG] vici client 12 requests: list-certs",
+    "2026-12-28T01:02:02 01[CFG] vici client 12 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  },
+  "p3a9": {
+   "peer_log_after_reply": [
+    "parsed IKE_AUTH response 1 [ N(AUTH_FAILED) ]",
+    "received AUTHENTICATION_FAILED notify error",
+    "2026-12-28T01:02:52 15[CFG] vici client 31 disconnected",
+    "2026-12-28T01:02:52 08[CFG] vici client 32 connected",
+    "2026-12-28T01:02:52 05[CFG] vici client 32 registered for: list-sa",
+    "2026-12-28T01:02:52 13[CFG] vici client 32 requests: list-sas",
+    "2026-12-28T01:02:52 10[CFG] vici client 32 disconnected",
+    "2026-12-28T01:02:55 08[CFG] vici client 33 connected",
+    "2026-12-28T01:02:55 06[CFG] vici client 33 registered for: list-sa",
+    "2026-12-28T01:02:55 13[CFG] vici client 33 requests: list-sas",
+    "2026-12-28T01:02:55 10[CFG] vici client 33 disconnected",
+    "2026-12-28T01:02:55 05[CFG] vici client 34 connected",
+    "2026-12-28T01:02:55 09[CFG] vici client 34 registered for: list-conn",
+    "2026-12-28T01:02:55 01[CFG] vici client 34 requests: list-conns",
+    "2026-12-28T01:02:55 07[CFG] vici client 34 disconnected",
+    "2026-12-28T01:02:55 08[CFG] vici client 35 connected",
+    "2026-12-28T01:02:55 06[CFG] vici client 35 registered for: list-cert",
+    "2026-12-28T01:02:55 13[CFG] vici client 35 requests: list-certs",
+    "2026-12-28T01:02:55 10[CFG] vici client 35 disconnected",
+    "2026-12-28T01:02:55 08[CFG] vici client 36 connected",
+    "2026-12-28T01:02:55 09[CFG] vici client 36 registered for: list-cert",
+    "2026-12-28T01:02:55 01[CFG] vici client 36 requests: list-certs",
+    "2026-12-28T01:02:55 07[CFG] vici client 36 disconnected"
+   ],
+   "gateway_asks_for": [
+    "new-ca",
+    "old-ca"
+   ]
+  }
+ }
+}

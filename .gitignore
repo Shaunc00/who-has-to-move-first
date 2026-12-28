@@ -1,0 +1,7 @@
+__pycache__/
+/runs/
+/preflight/preflight-*.txt
+/preflight/preflight-build.log
+# Every record belongs in the repository, whatever a personal ignore list says.
+!/evidence/**
+!/lab/example-run/**

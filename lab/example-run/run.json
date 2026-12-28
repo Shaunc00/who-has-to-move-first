@@ -1,0 +1,40 @@
+{
+ "run": "openlab1-20261227T093517Z",
+ "test_only": true,
+ "revision": "not checked, test only",
+ "started": "2026-12-27T09:35:17.611332Z",
+ "image": "sha256:b9e15d21076c38aa89d85b73d10343185ce470c81e3648576892344f3f7a2bc2",
+ "docker": "29.10.2 on linux/amd64, kernel 6.8.0-163-generic",
+ "host": "Linux x86_64",
+ "software": [
+  "strongSwan 6.1.0 swanctl (--version/-V)",
+  "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+  "tcpdump version 4.99.4"
+ ],
+ "plugins": {
+  "p1 gw": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ],
+  "p1 peer": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ]
+ },
+ "events": [
+  "2026-12-27T09:40:13.089257Z Pass 1, attempt 1: recorded",
+  "2026-12-27T09:43:21.098961Z Pass 1, attempt 2: recorded",
+  "2026-12-27T09:46:38.482899Z Pass 1, attempt 3: recorded",
+  "2026-12-27T09:49:48.545145Z Pass 1, attempt 4: recorded",
+  "2026-12-27T09:52:58.537166Z Pass 1, attempt 5: recorded",
+  "2026-12-27T09:56:07.746653Z Pass 1, attempt 6: recorded",
+  "2026-12-27T09:59:22.234927Z Pass 1, attempt 7: recorded",
+  "2026-12-27T10:02:43.845930Z Pass 1, attempt 8: recorded",
+  "2026-12-27T10:11:01.333706Z Pass 1, attempt 9: recorded"
+ ],
+ "code": {
+  "run.py": "c1a1370520cb057e29cafaca4c164bd6c55b1578ddde0c7132bd98df24cd3fd9",
+  "analyse.py": "9d1efe9d5abfaeeb4c43ea7572d7394b54430bc23369bd1d344b68d889ca4c1b",
+  "lab-node.sh": "447dee9633ffd63f37d785ce10e22868604f8cd424ecf8a52f5d327de55b1472"
+ },
+ "ended": "2026-12-27T10:11:22.590114Z",
+ "complete": true
+}

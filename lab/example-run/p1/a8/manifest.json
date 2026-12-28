@@ -1,0 +1,62 @@
+{
+ "attempt": 8,
+ "tag": "p1a8-c2357dc5",
+ "setup": [
+  [
+   "gw",
+   "--load-all",
+   "--clear"
+  ],
+  [
+   "peer",
+   "--load-all",
+   "--clear"
+  ]
+ ],
+ "steps": [
+  {
+   "step": 0,
+   "start": "2026-12-27T10:01:08.948737Z",
+   "commands": [
+    [
+     "peer",
+     "--initiate",
+     "--child",
+     "p1a8-c2357dc5",
+     "--timeout",
+     "20"
+    ]
+   ],
+   "gw_log_line": 121,
+   "peer_log_line": 119,
+   "end": "2026-12-27T10:02:26.852680Z"
+  }
+ ],
+ "records": {
+  "0.capture.txt": "73780e76131ee826c541875583ab8a70ec89e8c6e3ca613aea65926646f4ae12",
+  "0.cmd": "4544c6bcc446e62b7bc1f31c25c76cf953dacc292f70557047f1b37a22844389",
+  "0.gw.txt": "07e7c7fada7689064018e6e345119f4e8145b0eea5fb6d635070ae77ee29dbc6",
+  "0.pcap": "1f65f4b8d8e3d19dcc0067e0131af2bea8d55f60cf5395f577870b7affb58678",
+  "0.peer.txt": "738af098959367d0e9bdff5662dd0de865729bfb3a8bf430ee720212586b97c2",
+  "0.ping": "e74d38707456903dadc4d2c6939ad36a45397a969e9a3b4fba26f9a5489bc44c",
+  "after.gw.conf": "40c46fe59b395d4c76da597bea5dcad84b98333a58c7d0622055ce45b4611542",
+  "after.peer.conf": "459c0bb606655b6f41cff4ec9e7e97cf53db4d23179497fe2071805a24cdcdfc",
+  "before.gw.conf": "40c46fe59b395d4c76da597bea5dcad84b98333a58c7d0622055ce45b4611542",
+  "before.gw.txt": "e29bb61ea4b3131cd6e46dcd1b92b660fa2d1cf41f506724552a0c5d18123405",
+  "before.own.txt": "5b8ca6d8d9c72605900e786ecf94d0f28a1da09b0e1d44a866deb4054ab3a16f",
+  "before.peer.conf": "459c0bb606655b6f41cff4ec9e7e97cf53db4d23179497fe2071805a24cdcdfc",
+  "before.peer.txt": "f1afd2811f3ac4bda848cbd4299c3a2793bf50dd3943916fcdcc2090663e15a2",
+  "before.ping": "4fd4ac508b5a5493065e488a24306a05c3147f08043b7d0a8a2b47d7f9053999",
+  "gw.log": "2425d63153f5cfc4b7e213eaa1e4103abef03442ed0bd63b4dddff79efe11b31",
+  "peer.log": "fb0c945cf6dd9657c5c6e11ee30df7e5d38b01046545e0dff104709b492d6376"
+ },
+ "run": "openlab1-20261227T093517Z",
+ "image": "sha256:b9e15d21076c38aa89d85b73d10343185ce470c81e3648576892344f3f7a2bc2",
+ "revision": "not checked, test only",
+ "code": {
+  "run.py": "c1a1370520cb057e29cafaca4c164bd6c55b1578ddde0c7132bd98df24cd3fd9",
+  "analyse.py": "9d1efe9d5abfaeeb4c43ea7572d7394b54430bc23369bd1d344b68d889ca4c1b",
+  "lab-node.sh": "447dee9633ffd63f37d785ce10e22868604f8cd424ecf8a52f5d327de55b1472"
+ },
+ "pass": 1
+}

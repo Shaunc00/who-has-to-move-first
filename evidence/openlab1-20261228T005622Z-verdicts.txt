@@ -1,0 +1,44 @@
+Run openlab1-20261228T005622Z
+
+Pass 1
+  Attempt 1: Connected
+  Attempt 2: Refused because of the CA
+  Attempt 3: Connected
+  Attempt 4: Connected
+  Attempt 5: Refused because of the CA
+  Attempt 6: Connected
+  Attempt 7: Connected
+  Attempt 8: Connected
+  Attempt 9: Stayed up, then refused because of the CA
+  Questions: 1 Yes, 2 Yes, 3 Yes
+
+Pass 2
+  Attempt 1: Connected
+  Attempt 2: Refused because of the CA
+  Attempt 3: Connected
+  Attempt 4: Connected
+  Attempt 5: Refused because of the CA
+  Attempt 6: Connected
+  Attempt 7: Connected
+  Attempt 8: Connected
+  Attempt 9: Stayed up, then refused because of the CA
+  Questions: 1 Yes, 2 Yes, 3 Yes
+
+Pass 3
+  Attempt 1: Connected
+  Attempt 2: Refused because of the CA
+  Attempt 3: Connected
+  Attempt 4: Connected
+  Attempt 5: Refused because of the CA
+  Attempt 6: Connected
+  Attempt 7: Connected
+  Attempt 8: Connected
+  Attempt 9: Stayed up, then refused because of the CA
+  Questions: 1 Yes, 2 Yes, 3 Yes
+
+All three passes together
+  1. Does the gateway owner have to act first? Yes
+  2. Can the peer move at its own time during an overlap? Yes
+  3. Can the failure come late? Yes
+
+This is the automatic result. The reviewer judges the raw records against the same rules.

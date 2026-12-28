@@ -1,0 +1,128 @@
+=== sas
+list-sa event {p3a8-ba8bc4fb {uniqueid=1 version=2 state=ESTABLISHED local-host=10.77.0.12 local-port=4500 local-id=peer.lab.invalid remote-host=10.77.0.11 remote-port=4500 remote-id=gw.lab.invalid initiator=yes initiator-spi=dc21802e2461ad8f responder-spi=d51fdadb0117048a encr-alg=AES_GCM_16 encr-keysize=256 prf-alg=PRF_HMAC_SHA2_384 dh-group=ECP_384 established=1 rekey-time=13191 child-sas {p3a8-ba8bc4fb-1 {name=p3a8-ba8bc4fb uniqueid=1 reqid=1 state=INSTALLED mode=TUNNEL protocol=ESP spi-in=c7c25abf spi-out=c474d59d encr-alg=AES_GCM_16 encr-keysize=256 bytes-in=420 packets-in=5 use-in=0 bytes-out=420 packets-out=5 use-out=0 rekey-time=3395 life-time=3959 install-time=1 local-ts=[10.77.2.1/32] remote-ts=[10.77.1.1/32]}}}}
+list-sas reply {}
+=== state
+src 10.77.0.12 dst 10.77.0.11
+	proto esp spi 0xc474d59d reqid 1 mode tunnel
+	replay-window 0 flag af-unspec
+	aead rfc4106(gcm(aes)) <<Keys hidden>> 128
+	lastused 2026-12-28 01:02:28
+	anti-replay context: seq 0x0, oseq 0x5, bitmap 0x00000000
+	dir out
+src 10.77.0.11 dst 10.77.0.12
+	proto esp spi 0xc7c25abf reqid 1 mode tunnel
+	replay-window 32 flag af-unspec
+	aead rfc4106(gcm(aes)) <<Keys hidden>> 128
+	lastused 2026-12-28 01:02:28
+	anti-replay context: seq 0x5, oseq 0x0, bitmap 0x0000001f
+	dir in
+=== policy
+src 10.77.2.1/32 dst 10.77.1.1/32 
+	dir out priority 367231 ptype main 
+	tmpl src 10.77.0.12 dst 10.77.0.11
+		proto esp spi 0xc474d59d reqid 1 mode tunnel
+src 10.77.1.1/32 dst 10.77.2.1/32 
+	dir fwd priority 367231 ptype main 
+	tmpl src 10.77.0.11 dst 10.77.0.12
+		proto esp reqid 1 mode tunnel
+src 10.77.1.1/32 dst 10.77.2.1/32 
+	dir in priority 367231 ptype main 
+	tmpl src 10.77.0.11 dst 10.77.0.12
+		proto esp reqid 1 mode tunnel
+src ::/0 dst ::/0 
+	socket in priority 0 ptype main 
+src ::/0 dst ::/0 
+	socket out priority 0 ptype main 
+src ::/0 dst ::/0 
+	socket in priority 0 ptype main 
+src ::/0 dst ::/0 
+	socket out priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket in priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket out priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket in priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket out priority 0 ptype main 
+=== conns
+list-conn event {p3a8-ba8bc4fb {local_addrs=[10.77.0.12] remote_addrs=[10.77.0.11] local_port=500 remote_port=500 version=IKEv2 reauth_time=0 rekey_time=14400 unique=UNIQUE_NO proposals {0 {encr=[AES_GCM_16_256] prf=[PRF_HMAC_SHA2_384] ke=[ECP_384]}} local-1 {id=peer.lab.invalid class=public key groups=[] cert_policy=[] certs=[O=open-lab, CN=peer.lab.invalid] cacerts=[]} remote-1 {id=gw.lab.invalid class=public key groups=[] cert_policy=[] certs=[] cacerts=[O=open-lab, CN=gateway-ca]} children {p3a8-ba8bc4fb {mode=TUNNEL rekey_time=3600 rekey_bytes=0 rekey_packets=0 dpd_action=none close_action=none esp_proposals {0 {encr=[AES_GCM_16_256] ke=[ECP_384] sn=[NO_EXT_SEQ]}} ah_proposals {} local-ts=[10.77.2.1/32] remote-ts=[10.77.1.1/32]}}}}
+list-conns reply {}
+=== certs
+-----BEGIN CERTIFICATE-----
+MIIB0jCCAXegAwIBAgIUSdTC+D/MS9JgmH8cN9s8PX6lNKcwCgYIKoZIzj0EAwIw
+KDERMA8GA1UECgwIb3Blbi1sYWIxEzARBgNVBAMMCmdhdGV3YXktY2EwHhcNMjYx
+MjI4MDAwMTE0WhcNMjYxMjMwMDEwMTE0WjAsMREwDwYDVQQKDAhvcGVuLWxhYjEX
+MBUGA1UEAwwOZ3cubGFiLmludmFsaWQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNC
+AAStvNS/ooh/G7s4a9nP6LMV0pWkZPrwKQLThlmNOi8nQMbZ1d/9UVvGMVy/WALQ
+nU0iPB9gst4zcN8yBPBHNQr+o3sweTAdBgNVHQ4EFgQUcColYfh3XKHyiYrY7vxk
+zApl+RUwHwYDVR0jBBgwFoAUSnPepNVUBQKvN9iQLUcty3LqRr0wGQYDVR0RBBIw
+EIIOZ3cubGFiLmludmFsaWQwDgYDVR0PAQH/BAQDAgeAMAwGA1UdEwEB/wQCMAAw
+CgYIKoZIzj0EAwIDSQAwRgIhAOTuNodjK0hzO8WD1un1QcUBA7BU4gE5j0J3nm2E
+9tw6AiEA1KdI6Y6hm4rS1TtYeO8m5RlvJx6KhszOdySSM0F3kIM=
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIB0DCCAXegAwIBAgIUGvXoh0xyN4wj26OwwaPyFe/Eap4wCgYIKoZIzj0EAwIw
+JDERMA8GA1UECgwIb3Blbi1sYWIxDzANBgNVBAMMBm5ldy1jYTAeFw0yNjEyMjgw
+MDAxMTRaFw0yNjEyMzAwMTAxMTRaMC4xETAPBgNVBAoMCG9wZW4tbGFiMRkwFwYD
+VQQDDBBwZWVyLmxhYi5pbnZhbGlkMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE
+DnQ7EpPUxNZ1Cpeyyxvk4yxqXgkdWqd8ozO3+amu+v+BAZJieo6zDIRURrtKC4yI
+nBFp0tdtrQwT/f5mDnL2jaN9MHswHQYDVR0OBBYEFHhbp37AULiDpjqD5uXdvjxx
+yRxTMB8GA1UdIwQYMBaAFEc6mR3Cg9Djf/Hkx721GT82ebnEMBsGA1UdEQQUMBKC
+EHBlZXIubGFiLmludmFsaWQwDgYDVR0PAQH/BAQDAgeAMAwGA1UdEwEB/wQCMAAw
+CgYIKoZIzj0EAwIDRwAwRAIgbws4Nx3kGU5D/Z0XFyi2/ONsp1sNXuvx8k9hlvRH
+BzoCIBdEK3rBCW9TJNph3oNUuhWFuePTj4RdGeJUHNoQyueV
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIBlTCCATqgAwIBAgIUIp4D33Xsbl/85ekGu11gUCRQ51kwCgYIKoZIzj0EAwIw
+KDERMA8GA1UECgwIb3Blbi1sYWIxEzARBgNVBAMMCmdhdGV3YXktY2EwHhcNMjYx
+MjI4MDEwMTE0WhcNMjcwMTA0MDEwMTE0WjAoMREwDwYDVQQKDAhvcGVuLWxhYjET
+MBEGA1UEAwwKZ2F0ZXdheS1jYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABIge
+HMs0lLVdDXYk27PnoityS+QduACkBXDyA2xN6YdRtJzmrfFPbobz0c2eQONSNvgc
+e2ElagNBp83xYsFLgjCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBRKc96k1VQFAq832JAtRy3LcupGvTAKBggqhkjOPQQDAgNJ
+ADBGAiEAqsi9R+A8rf+iBOgovgu1EOcUrNW/N3IVXwJNUpf3YO8CIQDxxhy2cTE3
+LcWch87kqg+2ICKm/bNpsYg7Uuu9yo7sYQ==
+-----END CERTIFICATE-----
+=== certlist
+
+List of X.509 End Entity Certificates
+
+  subject:  "O=open-lab, CN=gw.lab.invalid"
+  issuer:   "O=open-lab, CN=gateway-ca"
+  validity:  not before Dec 28 00:01:14 2026, ok
+             not after  Dec 30 01:01:14 2026, ok (expires in 47 hours)
+  serial:    49:d4:c2:f8:3f:cc:4b:d2:60:98:7f:1c:37:db:3c:3d:7e:a5:34:a7
+  altNames:  gw.lab.invalid
+  flags:     
+  authkeyId: 4a:73:de:a4:d5:54:05:02:af:37:d8:90:2d:47:2d:cb:72:ea:46:bd
+  subjkeyId: 70:2a:25:61:f8:77:5c:a1:f2:89:8a:d8:ee:fc:64:cc:0a:65:f9:15
+  pubkey:    ECDSA 256 bits
+  keyid:     b4:a5:69:7d:16:94:7d:ae:6c:f3:94:5d:ef:26:60:48:c7:29:e2:7e
+  subjkey:   70:2a:25:61:f8:77:5c:a1:f2:89:8a:d8:ee:fc:64:cc:0a:65:f9:15
+
+  subject:  "O=open-lab, CN=peer.lab.invalid"
+  issuer:   "O=open-lab, CN=new-ca"
+  validity:  not before Dec 28 00:01:14 2026, ok
+             not after  Dec 30 01:01:14 2026, ok (expires in 47 hours)
+  serial:    1a:f5:e8:87:4c:72:37:8c:23:db:a3:b0:c1:a3:f2:15:ef:c4:6a:9e
+  altNames:  peer.lab.invalid
+  flags:     
+  authkeyId: 47:3a:99:1d:c2:83:d0:e3:7f:f1:e4:c7:bd:b5:19:3f:36:79:b9:c4
+  subjkeyId: 78:5b:a7:7e:c0:50:b8:83:a6:3a:83:e6:e5:dd:be:3c:71:c9:1c:53
+  pubkey:    ECDSA 256 bits, has private key
+  keyid:     a3:93:0f:e0:cd:a3:27:df:48:c7:08:54:94:b3:8e:b8:95:ea:17:b7
+  subjkey:   78:5b:a7:7e:c0:50:b8:83:a6:3a:83:e6:e5:dd:be:3c:71:c9:1c:53
+
+List of X.509 CA Certificates
+
+  subject:  "O=open-lab, CN=gateway-ca"
+  issuer:   "O=open-lab, CN=gateway-ca"
+  validity:  not before Dec 28 01:01:14 2026, ok
+             not after  Jan 04 01:01:14 2027, ok (expires in 6 days)
+  serial:    22:9e:03:df:75:ec:6e:5f:fc:e5:e9:06:bb:5d:60:50:24:50:e7:59
+  flags:     CA CRLSign self-signed 
+  subjkeyId: 4a:73:de:a4:d5:54:05:02:af:37:d8:90:2d:47:2d:cb:72:ea:46:bd
+  pubkey:    ECDSA 256 bits
+  keyid:     e9:e9:dd:c2:82:71:e6:b6:86:60:82:f6:5a:89:5e:16:92:b1:6d:e8
+  subjkey:   4a:73:de:a4:d5:54:05:02:af:37:d8:90:2d:47:2d:cb:72:ea:46:bd
