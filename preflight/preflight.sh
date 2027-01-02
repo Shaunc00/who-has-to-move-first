@@ -2,7 +2,8 @@
 # Checks whether this machine can run the lab. It builds the image and tests one throwaway tunnel that uses
 # the Linux kernel's IPsec, then renews its IKE keys. No certificates are used.
 # Usage: ./preflight.sh            Result: preflight-report.txt
-# It creates two containers and one private network, all named openlab-pre-*, and removes them at the end.
+# It creates two containers and one private network, all named openlab-pre-*. At the end it removes them by their IDs,
+# and nothing else. If anything with these names is already there, it does not start and changes nothing.
 set -u
 cd "$(dirname "$0")" || exit 1
 image=openlab:preflight test_only=${OPENLAB_TEST_IMAGE:-}
@@ -11,13 +12,22 @@ report=preflight-report.txt
 PREFLIGHT_PSK=$(openssl rand -hex 16); export PREFLIGHT_PSK
 
 say() { echo "$*" | tee -a "$report"; }
-clean() { docker rm -f $gw $peer >/dev/null 2>&1; docker network rm $net >/dev/null 2>&1; return 0; }
+made='' net_id=''                                # the IDs of what this start has created
+clean() {
+  [ -z "$made" ] || docker rm -f $made >/dev/null 2>&1
+  [ -z "$net_id" ] || docker network rm "$net_id" >/dev/null 2>&1
+  return 0
+}
 stop() {
   say "FAIL: $*"
-  for end in $gw $peer; do
-    { echo "--- $end"; docker exec $end tail -40 /tmp/charon.log; docker exec $end ip xfrm state | grep -E '^src|spi'; } >> preflight-debug.txt 2>&1
+  for own in $made; do
+    { echo "--- $own"; docker exec "$own" tail -40 /tmp/charon.log; docker exec "$own" ip xfrm state | grep -E '^src|spi'; } >> preflight-debug.txt 2>&1
   done
   say "RESULT: NOT QUALIFIED"; exit 1
+}
+# Anything with a name that the preflight needs. It fails if Docker cannot answer.
+taken() {
+  docker ps -a --filter "name=^/($gw|$peer)\$" --format 'container {{.Names}}' && docker network ls --filter "name=^$net\$" --format 'network {{.Name}}'
 }
 pass() { say "PASS: $*"; }
 on() { docker exec "$@"; }
@@ -69,10 +79,15 @@ one_tunnel() {
   done
 }
 
+# Until here nothing has changed, neither in Docker nor in an earlier report.
+found=$(taken 2>/dev/null) || { echo "NOT STARTED: Docker is not running or does not answer"; exit 1; }
+if [ -n "$found" ]; then
+  echo "NOT STARTED: these names are already in use. Another preflight may be running, or one was cut off:"; echo "$found"
+  echo "If nothing of yours needs them, remove them yourself and start again."; exit 1
+fi
 : > "$report"; rm -f preflight-debug.txt preflight-build.log
 trap clean EXIT
-say "Open lab preflight 3, $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-docker info >/dev/null 2>&1 || stop "Docker is not running"
+say "Open lab preflight 4, $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 say "Host: $(uname -sm)"
 say "Docker: $(docker version --format '{{.Server.Version}} on {{.Server.Os}}/{{.Server.Arch}}, kernel {{.Server.KernelVersion}}')"
 if [ -n "$test_only" ]; then image=$test_only
@@ -81,11 +96,14 @@ id=$(docker image inspect --format '{{.Id}}' "$image" 2>/dev/null) || stop "the 
 say "Lab image: $id"
 say "Software: $(docker run --rm "$id" /opt/ss/sbin/swanctl --version 2>&1 | grep '^strongSwan' | cut -d' ' -f1-2), $(docker run --rm "$id" openssl version 2>/dev/null)"
 
-clean
-docker network create --internal --subnet 10.77.0.0/24 $net >/dev/null || stop "the private network could not be created"
+found=$(taken) || stop "Docker does not answer"
+[ -z "$found" ] || stop "another program has taken these names in the meantime: $found"
+net_id=$(docker network create --internal --subnet 10.77.0.0/24 $net) || stop "the private network could not be created"
 for pair in "$gw 10.77.0.11" "$peer 10.77.0.12"; do
-  docker run -d --name "${pair% *}" --network $net --ip "${pair#* }" --cap-add NET_ADMIN -e PREFLIGHT_PSK "$id" sleep infinity >/dev/null \
-    || stop "container ${pair% *} did not start"
+  new=$(docker create --name "${pair% *}" --network "$net_id" --ip "${pair#* }" --cap-add NET_ADMIN -e PREFLIGHT_PSK "$id" sleep infinity) \
+    || stop "container ${pair% *} could not be created"
+  made="$made $new"
+  docker start "$new" >/dev/null || stop "container ${pair% *} did not start"
 done
 on $gw node.sh gateway >/dev/null 2>&1 || stop "the gateway did not start"
 on $peer node.sh peer >/dev/null 2>&1 || stop "the peer did not start"

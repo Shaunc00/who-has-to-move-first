@@ -17,7 +17,7 @@ A small lab about changing the certificate issuer of a VPN peer. It tests whethe
 | --- | --- |
 | Read the result | [Result page](docs/who-has-to-move-first.md) |
 | Read the method and the exact rules | [Test plan](docs/who-has-to-move-first-test-plan.md) |
-| Check the published verdicts yourself | [Check the records](#check-the-records). It takes seconds and needs no Docker |
+| Check the published verdicts yourself | [Check the records](#check-the-records). It needs no Docker |
 | Run the lab yourself | [Repeat the lab](#repeat-the-lab) |
 
 ## What is in each folder, and its licence
@@ -55,7 +55,7 @@ A seal shows whether the records changed after they were sealed. It cannot prove
 
 ## Repeat the lab
 
-You need Docker, git, Python 3.6 or later, and a clone of this repository. The published run used Docker on an Apple silicon Mac. Other machines have not been tested.
+You need Docker, git, Bash, OpenSSL, Python 3.6 or later, and a clone of this repository. Building the image needs internet access, because it downloads packages and the strongSwan source. The published run used Docker on an Apple silicon Mac. Earlier trials included an emulated machine.
 
 ```
 ./preflight/preflight.sh
@@ -63,7 +63,7 @@ python3 repeat/repeat.py run
 python3 repeat/repeat.py judge runs/RUN-ID
 ```
 
-1. **The preflight** builds the image and checks that your machine can carry the tunnel. Go on only if it reports `QUALIFIED`.
+1. **The preflight** builds the image and checks that your machine can carry the tunnel. Go on only if it reports `QUALIFIED`. If it prints `NOT STARTED` because names are already in use, it has changed nothing.
 2. **The run** makes 27 attempts. The published run took about seven minutes. Keep the computer awake and leave it alone until the run ends.
 3. **The judging** applies the rules of the test plan to your records.
 
@@ -75,7 +75,7 @@ Nobody outside the project has repeated the lab yet, so we do not call it reprod
 
 - **No private keys.** The keys never left the containers, and the containers were removed after each pass. The listings leave out the session keys.
 - **Revision.** The records name the revision of a private working repository, which you will not find here. To check that this is the same code, compare the files in `lab/` with the hashes in the run’s `run.json`.
-- **Newer preflight script.** The script in `preflight/` waits longer on slow machines and does not count repeated messages twice. An earlier version, with the same tests, produced `evidence/preflight-report.txt`. The build file has not changed.
+- **Newer preflight script.** The script in `preflight/` waits longer on slow machines and does not count repeated messages twice. Since version 1.0.2, it does not start if the names it needs are in use, and it removes only what it created itself. An earlier version, with the same tests, produced `evidence/preflight-report.txt`. The build file has not changed.
 - **One long gap.** The computer paused for about 87 seconds before one attempt. The cause is unconfirmed, and it affected no verdict.
 
 *Independent research on a synthetic lab. Views are personal, not my employer’s. This work is not affiliated with or endorsed by the strongSwan project.*
